@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug train_lstm",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/train_lstm.py",
+      "console": "integratedTerminal",
+      "args": ["--processed", "processed", "--modeldir", "models", "--epochs", "10"]
+    }
+  ]
+}
